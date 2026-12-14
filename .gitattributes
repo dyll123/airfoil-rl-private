@@ -1,0 +1,2 @@
+# Preserve the frozen SHA-256 source fingerprints across checkouts.
+* -text

@@ -1,0 +1,11 @@
+# Python 3.10-3.12. Platform-specific PyTorch wheels are selected by pip.
+numpy>=1.24,<3
+scipy>=1.10,<2
+matplotlib>=3.7,<4
+cycler>=0.11,<1
+stable-baselines3==2.8.0
+gymnasium==1.2.2
+torch==2.6.0
+tensorboard>=2.12
+tqdm>=4.65
+rich>=13,<15
